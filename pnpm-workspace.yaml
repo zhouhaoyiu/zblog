@@ -8,3 +8,7 @@ allowBuilds:
   core-js-pure: true
   es5-ext: true
   fsevents: true
+
+minimumReleaseAgeExclude:
+  - '@types/node@26.6.11'
+  - vite@8.4.0

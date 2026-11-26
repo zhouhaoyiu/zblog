@@ -2,7 +2,7 @@ import React, { FC } from "react";
 import Fade from "../Fade";
 import styles from "./styles.module.scss";
 
-const TimelineHeader: FC = (props) => {
+const TimelineHeader: FC<{ children?: React.ReactNode }> = (props) => {
   const { children } = props;
 
   return (

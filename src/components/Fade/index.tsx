@@ -3,6 +3,7 @@ import classNames from "classnames";
 import styles from "./styles.module.scss";
 
 interface Props {
+  children?: React.ReactNode;
   top?: boolean;
   bottom?: boolean;
   left?: boolean;

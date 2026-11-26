@@ -1,4 +1,4 @@
-import React, { FC, ReactChild, useMemo } from "react";
+import React, { FC, ReactNode, useMemo } from "react";
 import Fade from "../Fade";
 import classNames from "classnames";
 import styles from "./styles.module.scss";
@@ -8,9 +8,9 @@ import { detectMobile } from "../../utils";
 interface Props {
   direction?: "left" | "right";
   time?: string | string[];
-  header?: string | (string | ReactChild)[];
-  content?: string | (string | ReactChild)[];
-  node?: ReactChild;
+  header?: string | (string | ReactNode)[];
+  content?: string | (string | ReactNode)[];
+  node?: ReactNode;
 }
 
 const isMobile = detectMobile();
