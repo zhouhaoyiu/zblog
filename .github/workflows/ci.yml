@@ -22,3 +22,5 @@ jobs:
       - run: pnpm --config.trust-lockfile=true install --frozen-lockfile
       - run: pnpm run lint
       - run: pnpm run build
+      - name: Run regression tests
+        run: node --test tests/*.test.mjs
